@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Savon d'Alep d'ici 40% — P'tite Chipie</title>
+  <meta name="description" content="Savon d'Alep d'ici 40% — savonnerie artisanale P'tite Chipie. Olive et laurier, saponification à froid, fabriqué en Suisse." />
+  <link rel="icon" href="assets/images/logo.jpg" type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span>Livraison offerte en Suisse dès CHF 80</span>
+      <span class="topbar__sep">·</span>
+      <span>Savons fabriqués à la main dans le Jura</span>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="P'tite Chipie — accueil">
+        <img src="assets/images/logo.jpg" alt="Logo P'tite Chipie savon artisanal" />
+      </a>
+      <form class="header__search" role="search" onsubmit="event.preventDefault();">
+        <input type="search" placeholder="Rechercher un savon…" aria-label="Rechercher" />
+        <button type="submit" aria-label="Lancer la recherche">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+      <div class="header__actions">
+        <div class="lang">
+          <button class="lang__toggle" aria-haspopup="true" aria-expanded="false">FR <span>▾</span></button>
+          <ul class="lang__menu" role="menu">
+            <li><a href="#" role="menuitem">Français</a></li>
+            <li><a href="#" role="menuitem">Deutsch</a></li>
+            <li><a href="#" role="menuitem">English</a></li>
+          </ul>
+        </div>
+        <a href="#" class="cart" aria-label="Panier">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 5h2l2.4 11.2a2 2 0 0 0 2 1.6h7.2a2 2 0 0 0 2-1.5L21 8H7"/><circle cx="10" cy="21" r="1.2"/><circle cx="18" cy="21" r="1.2"/></svg>
+          <span class="cart__count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mainnav" aria-label="Navigation principale">
+    <div class="container mainnav__inner">
+      <button class="mainnav__burger" aria-label="Ouvrir le menu">☰</button>
+      <ul class="mainnav__list">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="index.html#boutique" class="is-active">Boutique</a></li>
+        <li><a href="index.html#histoire">Notre histoire</a></li>
+        <li><a href="index.html#fabrication">Fabrication</a></li>
+        <li><a href="index.html#ingredients">Ingrédients</a></li>
+        <li><a href="index.html#blog">Blog</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <nav class="breadcrumb" aria-label="Fil d'ariane">
+    <div class="container">
+      <a href="index.html">Accueil</a> <span>/</span>
+      <a href="index.html#boutique">Boutique</a> <span>/</span>
+      <span>Savon d'Alep d'ici 40%</span>
+    </div>
+  </nav>
+
+  <section class="product">
+    <div class="container product__grid">
+      <!-- Gallery -->
+      <div class="gallery">
+        <div class="gallery__main" id="galleryMain">
+          <img id="galleryImage" src="assets/images/product-1.jpg" alt="Savon d'Alep d'ici 40% — vue principale" width="1200" height="1200" />
+        </div>
+        <div class="gallery__thumbs" id="galleryThumbs">
+          <button class="thumb is-active" data-src="assets/images/product-1.jpg"><img src="assets/images/product-1.jpg" alt="Vue 1" loading="lazy" /></button>
+          <button class="thumb" data-src="assets/images/product-2.jpg"><img src="assets/images/product-2.jpg" alt="Vue 2" loading="lazy" /></button>
+          <button class="thumb" data-src="assets/images/product-3.jpg"><img src="assets/images/product-3.jpg" alt="Vue 3" loading="lazy" /></button>
+        </div>
+      </div>
+
+      <!-- Info -->
+      <div class="pinfo">
+        <p class="eyebrow">Corps · Visage</p>
+        <h1 class="pinfo__title">Savon d'Alep d'ici 40%</h1>
+        <p class="pinfo__lede">Un savon d'Alep revisité, fabriqué en Suisse à partir d'huile d'olive et de 40% d'huile de baies de laurier. Une recette ancestrale, adaptée à toutes les peaux, même les plus sensibles.</p>
+
+        <div class="pinfo__price">
+          <span class="price">CHF 12.00</span>
+          <span class="price__meta">Pain d'environ 100 g · TVA incluse</span>
+        </div>
+
+        <div class="pinfo__buy">
+          <div class="qty" role="group" aria-label="Quantité">
+            <button type="button" class="qty__btn" data-step="-1" aria-label="Diminuer">−</button>
+            <input type="number" id="qty" value="1" min="1" aria-label="Quantité" />
+            <button type="button" class="qty__btn" data-step="1" aria-label="Augmenter">+</button>
+          </div>
+          <button type="button" class="btn btn--dark btn--wide" id="addToCart">Ajouter au panier</button>
+        </div>
+
+        <ul class="pinfo__perks">
+          <li>Saponification à froid</li>
+          <li>100% naturel · Sans huile de palme</li>
+          <li>Fabriqué à la main en Suisse</li>
+          <li>Livraison offerte dès CHF 80</li>
+        </ul>
+
+        <div class="accordion">
+          <details open>
+            <summary>Description</summary>
+            <p>Notre <strong>Savon d'Alep d'ici 40%</strong> est une réinterprétation contemporaine d'une recette millénaire. Il est fabriqué selon la méthode traditionnelle de saponification à froid, à partir d'huile d'olive et d'une part généreuse (40%) d'huile de baies de laurier. Le résultat&nbsp;: un savon doux, apaisant, respectueux du film hydrolipidique, qui convient au visage comme au corps et aux peaux les plus sensibles.</p>
+          </details>
+          <details>
+            <summary>Composition (INCI)</summary>
+            <p>Sodium Olivate, Sodium Lauratate, Aqua, Glycerin, Laurus Nobilis Oil.</p>
+          </details>
+          <details>
+            <summary>Conseils d'utilisation</summary>
+            <p>Faire mousser entre les mains humides ou sur un gant. Masser en douceur sur la peau humide, puis rincer à l'eau claire. Conserver le savon sur un porte-savon drainant afin de prolonger sa durée de vie.</p>
+          </details>
+          <details>
+            <summary>Livraison & retours</summary>
+            <p>Livraison en Suisse en 2 à 4 jours ouvrés. Offerte dès CHF 80 d'achat. Retour possible sous 14 jours pour les produits non ouverts.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related products -->
+  <section class="products products--related">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow center">Vous aimerez aussi</p>
+        <h2 class="display center">Nos autres savons</h2>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <a href="product.html" class="product-card__media">
+            <img src="assets/images/related-1.jpg" alt="Savon lavande fine" loading="lazy" width="600" height="600" />
+            <button class="quick-view" type="button">Aperçu rapide</button>
+          </a>
+          <div class="product-card__body">
+            <h3><a href="product.html">Lavande fine</a></h3>
+            <p class="product-card__meta">Fleurs de Provence · 100 g</p>
+            <p class="product-card__price">CHF 11.00</p>
+          </div>
+        </article>
+        <article class="product-card">
+          <a href="product.html" class="product-card__media">
+            <img src="assets/images/related-2.jpg" alt="Savon miel & avoine" loading="lazy" width="600" height="600" />
+            <button class="quick-view" type="button">Aperçu rapide</button>
+          </a>
+          <div class="product-card__body">
+            <h3><a href="product.html">Miel & Avoine</a></h3>
+            <p class="product-card__meta">Douceur nourrissante · 100 g</p>
+            <p class="product-card__price">CHF 10.50</p>
+          </div>
+        </article>
+        <article class="product-card">
+          <a href="product.html" class="product-card__media">
+            <img src="assets/images/related-3.jpg" alt="Savon charbon actif" loading="lazy" width="600" height="600" />
+            <button class="quick-view" type="button">Aperçu rapide</button>
+          </a>
+          <div class="product-card__body">
+            <h3><a href="product.html">Charbon actif</a></h3>
+            <p class="product-card__meta">Purifiant · 100 g</p>
+            <p class="product-card__price">CHF 12.50</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col">
+        <h4>À propos</h4>
+        <p>P'tite Chipie est une savonnerie artisanale suisse qui célèbre la lenteur, le naturel et le geste juste.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Catégories</h4>
+        <ul>
+          <li><a href="#">Savons visage</a></li>
+          <li><a href="#">Savons corps</a></li>
+          <li><a href="#">Savons enfants</a></li>
+          <li><a href="#">Coffrets cadeaux</a></li>
+          <li><a href="#">Accessoires</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Liens utiles</h4>
+        <ul>
+          <li><a href="#">Livraison & retours</a></li>
+          <li><a href="#">Conditions générales</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">Nous contacter</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Newsletter</h4>
+        <p>Inspirations, nouveautés et rituels de saison.</p>
+        <form class="footer__news" onsubmit="event.preventDefault();">
+          <input type="email" placeholder="E-mail" aria-label="E-mail" required />
+          <button type="submit" aria-label="Envoyer">→</button>
+        </form>
+        <div class="socials">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">Pinterest</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <div class="container footer__bar-inner">
+        <span>© <span id="year"></span> P'tite Chipie — Savonnerie artisanale suisse</span>
+        <span>Fait à la main, avec amour.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
